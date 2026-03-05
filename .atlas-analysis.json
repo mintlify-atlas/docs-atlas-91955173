@@ -1,0 +1,110 @@
+{
+  "projectType": "saas",
+  "projectName": "HomeHunt",
+  "projectDescription": "Student housing marketplace connecting verified OSU students for trusted housing options near campus",
+  "theme": "almond",
+  "primaryColor": "#040404",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/browse-listings",
+              "features/create-listing",
+              "features/search-filters",
+              "features/favorites",
+              "features/dashboard",
+              "features/messaging"
+            ]
+          },
+          {
+            "group": "Furniture Marketplace",
+            "pages": [
+              "furniture/overview",
+              "furniture/buying-selling"
+            ]
+          },
+          {
+            "group": "User Guides",
+            "pages": [
+              "guides/verification",
+              "guides/safety",
+              "guides/best-practices"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Technical",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "technical/overview",
+              "technical/tech-stack",
+              "technical/database-schema"
+            ]
+          },
+          {
+            "group": "Setup & Deployment",
+            "pages": [
+              "technical/local-setup",
+              "technical/supabase-config",
+              "technical/environment-variables",
+              "technical/deployment"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "components/ui-components",
+              "components/listing-components",
+              "components/layout"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "OSU email verification system",
+    "Property listing creation and management",
+    "Advanced search with filters (price, area, semester, bedrooms)",
+    "User dashboard with analytics (views, likes, saves)",
+    "Favorites and saved searches",
+    "Real-time messaging system",
+    "Furniture marketplace for buying/selling",
+    "3D property viewing",
+    "Social features (likes, shares, comments)",
+    "Scam detection and reporting system"
+  ],
+  "publicApiSurface": [
+    "Landing page (/)",
+    "Browse listings (/browse)",
+    "Listing detail (/listing/:slug)",
+    "Create listing (/create-listing)",
+    "User dashboard (/dashboard)",
+    "Favorites (/favorites)",
+    "Messages (/messages)",
+    "Authentication (/auth)",
+    "Supabase client integration",
+    "AuthContext provider",
+    "ListingCard component",
+    "SearchFilters component",
+    "ThreeDViewer component",
+    "FeaturedListings component"
+  ]
+}
